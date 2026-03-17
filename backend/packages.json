@@ -1,0 +1,430 @@
+[
+  {
+    "id": 1,
+    "package_name": "Kashmir Valley Paradise",
+    "destination": "Srinagar, Gulmarg and Pahalgam",
+    "duration_days": 6,
+    "travel_type": "nature",
+    "price_per_person": 18500,
+    "budget_category": "mid",
+    "rating": 4.8,
+    "popularity": 96,
+    "tags": ["mountains", "snow", "lake", "scenic", "nature", "couple", "peaceful"],
+    "description": "A breathtaking Kashmir package covering Srinagar, Gulmarg, and Pahalgam. Travelers enjoy the calm beauty of Dal Lake, Mughal gardens, snowy landscapes, pine forests, and green valleys. This package is ideal for nature lovers, couples, and anyone looking for a peaceful escape in the Himalayas.",
+    "highlights": [
+      "Shikara ride on Dal Lake",
+      "Stay near scenic mountain views",
+      "Visit Mughal Gardens in Srinagar",
+      "Snow activities in Gulmarg",
+      "Explore valleys and rivers in Pahalgam"
+    ],
+    "places_covered": [
+      {
+        "name": "Srinagar",
+        "about": "Famous for Dal Lake, houseboats, Mughal gardens, local Kashmiri markets, and beautiful mountain surroundings."
+      },
+      {
+        "name": "Gulmarg",
+        "about": "A famous hill station known for snow, skiing, cable car rides, and wide meadows with stunning Himalayan views."
+      },
+      {
+        "name": "Pahalgam",
+        "about": "A peaceful valley destination with rivers, pine forests, green landscapes, and ideal picnic or sightseeing spots."
+      }
+    ],
+    "inclusions": [
+      "Hotel stay",
+      "Daily breakfast",
+      "Local sightseeing",
+      "Pickup and drop",
+      "Shikara experience"
+    ],
+    "best_for": ["couples", "families", "nature lovers"],
+    "season": "March to October",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+  },
+  {
+    "id": 2,
+    "package_name": "Royal Rajasthan Heritage Trail",
+    "destination": "Jaipur, Jodhpur and Udaipur",
+    "duration_days": 7,
+    "travel_type": "cultural",
+    "price_per_person": 17200,
+    "budget_category": "mid",
+    "rating": 4.7,
+    "popularity": 94,
+    "tags": ["heritage", "forts", "palaces", "culture", "history", "family", "architecture"],
+    "description": "A colorful Rajasthan journey through Jaipur, Jodhpur, and Udaipur. This package showcases grand forts, royal palaces, desert charm, local bazaars, and traditional Rajasthani culture. It is perfect for travelers interested in history, architecture, and rich cultural experiences.",
+    "highlights": [
+      "Amber Fort and City Palace visit",
+      "Explore blue streets of Jodhpur",
+      "Boat ride in Udaipur",
+      "Traditional market shopping",
+      "Heritage sightseeing across royal cities"
+    ],
+    "places_covered": [
+      {
+        "name": "Jaipur",
+        "about": "The Pink City is known for Amber Fort, Hawa Mahal, City Palace, colorful bazaars, and royal heritage."
+      },
+      {
+        "name": "Jodhpur",
+        "about": "Known as the Blue City, famous for Mehrangarh Fort, old city lanes, and majestic desert-era architecture."
+      },
+      {
+        "name": "Udaipur",
+        "about": "The City of Lakes offers palaces, scenic boat rides, romantic sunsets, and elegant heritage charm."
+      }
+    ],
+    "inclusions": [
+      "Hotel accommodation",
+      "Breakfast",
+      "City sightseeing",
+      "Intercity transfers",
+      "Boat ride in Udaipur"
+    ],
+    "best_for": ["families", "history lovers", "culture explorers"],
+    "season": "October to March",
+    "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245"
+  },
+  {
+    "id": 3,
+    "package_name": "Goa Beach Fun Escape",
+    "destination": "North Goa and South Goa",
+    "duration_days": 5,
+    "travel_type": "beach",
+    "price_per_person": 12800,
+    "budget_category": "mid",
+    "rating": 4.6,
+    "popularity": 98,
+    "tags": ["beach", "party", "sea", "friends", "nightlife", "relaxation", "water sports"],
+    "description": "A lively Goa package designed for beach lovers, friend groups, and relaxed vacation seekers. It covers the energetic beaches of North Goa and the quieter scenic beauty of South Goa. Travelers can enjoy beach hopping, nightlife, water sports, shacks, and sunset moments by the Arabian Sea.",
+    "highlights": [
+      "Explore famous North Goa beaches",
+      "Relax at calm South Goa beaches",
+      "Optional water sports activities",
+      "Beachside dining and nightlife",
+      "Sunset and coastal sightseeing"
+    ],
+    "places_covered": [
+      {
+        "name": "North Goa",
+        "about": "Known for Baga, Calangute, Anjuna, beach cafes, water sports, nightlife, and energetic tourist vibes."
+      },
+      {
+        "name": "South Goa",
+        "about": "Famous for peaceful beaches like Colva and Palolem, scenic shoreline views, and a more relaxed holiday experience."
+      }
+    ],
+    "inclusions": [
+      "Hotel stay",
+      "Breakfast",
+      "Beach sightseeing",
+      "Airport or station transfer",
+      "Local travel assistance"
+    ],
+    "best_for": ["friends", "couples", "beach lovers"],
+    "season": "November to February",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  },
+  {
+    "id": 4,
+    "package_name": "Golden Triangle Discovery",
+    "destination": "Delhi, Agra and Jaipur",
+    "duration_days": 6,
+    "travel_type": "historical",
+    "price_per_person": 15400,
+    "budget_category": "mid",
+    "rating": 4.7,
+    "popularity": 95,
+    "tags": ["history", "monuments", "culture", "family", "heritage", "architecture", "classic"],
+    "description": "A classic India travel circuit covering Delhi, Agra, and Jaipur. This package is one of the best introductions to India, combining grand monuments, Mughal history, royal palaces, local markets, and cultural experiences. It is ideal for first-time travelers and families.",
+    "highlights": [
+      "Visit the Taj Mahal in Agra",
+      "See famous landmarks in Delhi",
+      "Explore Jaipur forts and palaces",
+      "Experience classic North India culture",
+      "Ideal for first-time India travel"
+    ],
+    "places_covered": [
+      {
+        "name": "Delhi",
+        "about": "India’s capital city with famous sites like India Gate, Qutub Minar, Red Fort, and bustling old markets."
+      },
+      {
+        "name": "Agra",
+        "about": "Home to the Taj Mahal, Agra Fort, and rich Mughal architecture with strong historical importance."
+      },
+      {
+        "name": "Jaipur",
+        "about": "A royal city featuring grand forts, palaces, colorful streets, and traditional Rajasthani shopping."
+      }
+    ],
+    "inclusions": [
+      "Hotel stay",
+      "Breakfast",
+      "Sightseeing support",
+      "City transfers",
+      "Guided monument visits"
+    ],
+    "best_for": ["families", "history lovers", "first-time travelers"],
+    "season": "October to March",
+    "image": "https://images.unsplash.com/photo-1548013146-72479768bada"
+  },
+  {
+    "id": 5,
+    "package_name": "Himachal Adventure Explorer",
+    "destination": "Manali, Solang Valley and Kasol",
+    "duration_days": 6,
+    "travel_type": "adventure",
+    "price_per_person": 16200,
+    "budget_category": "mid",
+    "rating": 4.8,
+    "popularity": 93,
+    "tags": ["adventure", "mountains", "trekking", "snow", "friends", "camping", "nature"],
+    "description": "A fun-filled Himachal package for adventure lovers and mountain explorers. This tour covers the popular mountain town of Manali, the activity-rich Solang Valley, and the laid-back beauty of Kasol. Perfect for trekking, snow fun, scenic drives, and memorable trips with friends.",
+    "highlights": [
+      "Adventure activities in Solang Valley",
+      "Mountain stay in Manali",
+      "Scenic riverside vibes in Kasol",
+      "Ideal for trekking and road trip lovers",
+      "Beautiful valleys, forests, and snowy views"
+    ],
+    "places_covered": [
+      {
+        "name": "Manali",
+        "about": "A top hill station known for cool weather, mountain views, cafes, local markets, and nearby snow points."
+      },
+      {
+        "name": "Solang Valley",
+        "about": "Popular for adventure sports, paragliding, ropeway views, and snow activities during the winter season."
+      },
+      {
+        "name": "Kasol",
+        "about": "A peaceful Himalayan village by the Parvati River, loved for trekking, cafes, and backpacker-friendly atmosphere."
+      }
+    ],
+    "inclusions": [
+      "Hotel stay",
+      "Breakfast and dinner",
+      "Local sightseeing",
+      "Campfire support where available",
+      "Transport assistance"
+    ],
+    "best_for": ["friends", "adventure seekers", "young travelers"],
+    "season": "April to June",
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+  },
+  {
+    "id": 6,
+    "package_name": "Kerala Backwaters and Hills Retreat",
+    "destination": "Munnar, Thekkady and Alleppey",
+    "duration_days": 6,
+    "travel_type": "relaxation",
+    "price_per_person": 14900,
+    "budget_category": "mid",
+    "rating": 4.9,
+    "popularity": 97,
+    "tags": ["kerala", "backwaters", "tea gardens", "houseboat", "nature", "couple", "family"],
+    "description": "A peaceful Kerala tour combining misty hill stations, spice plantations, wildlife charm, and serene backwaters. This package offers the beauty of Munnar’s tea gardens, Thekkady’s forest atmosphere, and an unforgettable Alleppey backwater stay. Great for both couples and families.",
+    "highlights": [
+      "Tea gardens and viewpoints in Munnar",
+      "Nature and spice plantation feel in Thekkady",
+      "Houseboat or backwater stay in Alleppey",
+      "Relaxed scenic Kerala experience",
+      "Perfect balance of hills and water"
+    ],
+    "places_covered": [
+      {
+        "name": "Munnar",
+        "about": "A famous hill station with tea plantations, misty weather, scenic roads, waterfalls, and beautiful viewpoints."
+      },
+      {
+        "name": "Thekkady",
+        "about": "Known for forests, spice plantations, wildlife activities, and nature-centered sightseeing experiences."
+      },
+      {
+        "name": "Alleppey",
+        "about": "The heart of Kerala backwaters, famous for houseboats, canals, coconut-lined waters, and peaceful village scenery."
+      }
+    ],
+    "inclusions": [
+      "Hotel stay",
+      "Breakfast",
+      "Houseboat experience",
+      "Sightseeing",
+      "Pickup and drop"
+    ],
+    "best_for": ["couples", "families", "nature lovers"],
+    "season": "September to March",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+  },
+  {
+    "id": 7,
+    "package_name": "North East Scenic Escape",
+    "destination": "Gangtok and Darjeeling",
+    "duration_days": 6,
+    "travel_type": "nature",
+    "price_per_person": 17600,
+    "budget_category": "mid",
+    "rating": 4.7,
+    "popularity": 89,
+    "tags": ["hills", "tea gardens", "monastery", "mountains", "peaceful", "nature", "family"],
+    "description": "A refreshing North East India package featuring Gangtok and Darjeeling. This tour offers mountain views, cool climate, monasteries, tea gardens, and peaceful town vibes. It is ideal for travelers who want a scenic and less hectic holiday in the eastern Himalayas.",
+    "highlights": [
+      "Mountain town stay in Gangtok",
+      "Tea garden beauty in Darjeeling",
+      "Monasteries and local culture",
+      "Cool weather and scenic roads",
+      "Perfect for calm family vacations"
+    ],
+    "places_covered": [
+      {
+        "name": "Gangtok",
+        "about": "A clean and scenic hill town known for monasteries, mountain views, local cafes, and peaceful roads."
+      },
+      {
+        "name": "Darjeeling",
+        "about": "Famous for tea plantations, toy train charm, panoramic viewpoints, and a classic hill station atmosphere."
+      }
+    ],
+    "inclusions": [
+      "Hotel stay",
+      "Breakfast",
+      "Sightseeing",
+      "Intercity transfers",
+      "Travel assistance"
+    ],
+    "best_for": ["families", "couples", "nature lovers"],
+    "season": "March to June",
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+  },
+  {
+    "id": 8,
+    "package_name": "Andaman Island Bliss",
+    "destination": "Port Blair, Havelock and Neil Island",
+    "duration_days": 6,
+    "travel_type": "beach",
+    "price_per_person": 23800,
+    "budget_category": "premium",
+    "rating": 4.9,
+    "popularity": 91,
+    "tags": ["island", "beach", "sea", "honeymoon", "water sports", "romantic", "relaxation"],
+    "description": "A premium island holiday in the Andaman Islands with turquoise waters, white-sand beaches, and tropical beauty. This package includes Port Blair, Havelock, and Neil Island, making it ideal for honeymooners, beach lovers, and travelers seeking a calm yet memorable coastal escape.",
+    "highlights": [
+      "Beautiful island beaches",
+      "Crystal-clear sea views",
+      "Romantic and premium coastal stay",
+      "Ferry transfers between islands",
+      "Perfect for honeymoon and beach relaxation"
+    ],
+    "places_covered": [
+      {
+        "name": "Port Blair",
+        "about": "The gateway to the Andaman Islands, known for local sightseeing, sea views, and historical attractions."
+      },
+      {
+        "name": "Havelock Island",
+        "about": "Famous for Radhanagar Beach, water activities, clear blue water, and relaxing tropical resort vibes."
+      },
+      {
+        "name": "Neil Island",
+        "about": "A quiet island destination known for peaceful beaches, natural beauty, and laid-back island charm."
+      }
+    ],
+    "inclusions": [
+      "Hotel stay",
+      "Breakfast",
+      "Ferry transfers",
+      "Island sightseeing",
+      "Airport transfer"
+    ],
+    "best_for": ["honeymooners", "couples", "beach lovers"],
+    "season": "October to May",
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+  },
+  {
+    "id": 9,
+    "package_name": "Varanasi and Ayodhya Spiritual Journey",
+    "destination": "Varanasi and Ayodhya",
+    "duration_days": 5,
+    "travel_type": "spiritual",
+    "price_per_person": 11800,
+    "budget_category": "budget",
+    "rating": 4.6,
+    "popularity": 88,
+    "tags": ["temple", "spiritual", "culture", "ghats", "pilgrimage", "heritage", "family"],
+    "description": "A spiritually rich package covering Varanasi and Ayodhya, two of India’s most important religious and cultural destinations. Travelers can experience temple visits, sacred river ghats, evening ceremonies, and the timeless atmosphere of ancient Indian civilization.",
+    "highlights": [
+      "Ganga ghat experience in Varanasi",
+      "Temple visits in both cities",
+      "Deep spiritual and cultural atmosphere",
+      "Ideal for pilgrimage and heritage travel",
+      "Traditional local experiences"
+    ],
+    "places_covered": [
+      {
+        "name": "Varanasi",
+        "about": "One of the world’s oldest living cities, known for the Ganga ghats, temples, spirituality, and evening aarti."
+      },
+      {
+        "name": "Ayodhya",
+        "about": "A major pilgrimage city deeply connected with Indian tradition, temple heritage, and spiritual tourism."
+      }
+    ],
+    "inclusions": [
+      "Hotel stay",
+      "Breakfast",
+      "Temple and local sightseeing",
+      "Pickup and drop",
+      "Travel coordination"
+    ],
+    "best_for": ["families", "senior travelers", "spiritual travelers"],
+    "season": "October to March",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da"
+  },
+  {
+    "id": 10,
+    "package_name": "Ladakh High Altitude Adventure",
+    "destination": "Leh, Nubra Valley and Pangong Lake",
+    "duration_days": 7,
+    "travel_type": "adventure",
+    "price_per_person": 26500,
+    "budget_category": "premium",
+    "rating": 4.9,
+    "popularity": 92,
+    "tags": ["ladakh", "adventure", "mountains", "lake", "road trip", "friends", "scenic"],
+    "description": "An unforgettable Ladakh package for travelers who love dramatic landscapes, road trips, mountain passes, and unique high-altitude beauty. The journey covers Leh, Nubra Valley, and Pangong Lake, offering one of the most iconic and visually stunning experiences in India.",
+    "highlights": [
+      "Explore Leh town and local monasteries",
+      "Visit Nubra Valley sand dunes",
+      "See the iconic Pangong Lake",
+      "Epic mountain road trip experience",
+      "One of the most scenic adventure tours in India"
+    ],
+    "places_covered": [
+      {
+        "name": "Leh",
+        "about": "The main town of Ladakh, known for monasteries, mountain landscapes, local culture, and altitude adventure."
+      },
+      {
+        "name": "Nubra Valley",
+        "about": "A unique cold desert region with sand dunes, mountain scenery, and a distinct high-altitude landscape."
+      },
+      {
+        "name": "Pangong Lake",
+        "about": "A world-famous high-altitude lake known for its changing blue shades and breathtaking surroundings."
+      }
+    ],
+    "inclusions": [
+      "Hotel and camp stay",
+      "Breakfast and dinner",
+      "Local transport",
+      "Sightseeing",
+      "Airport pickup and drop"
+    ],
+    "best_for": ["friends", "adventure lovers", "road trip travelers"],
+    "season": "May to September",
+    "image": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963"
+  }
+]
